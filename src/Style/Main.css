@@ -1,0 +1,151 @@
+.Main{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Content{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 500px;
+    text-align: center;
+}
+.btn{
+    outline: none;
+    border: none;
+    margin: 0 10px;
+    width: 230px;
+    padding: 15px 30px;
+    border: solid brown ;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.Show{
+    background-color: brown;
+    color: white;
+}
+.Show:hover{
+    background-color: white;
+    color: brown;
+    transition: 0.4s;
+     box-shadow: 0 0 20px rgb(197, 48, 48);
+}
+.Connect{
+    color: maroon;
+}
+.Connect:hover{
+    background-color: brown;
+    color: white;
+    transition: 0.4s;
+    box-shadow: 0 0 20px rgb(197, 48, 48);
+}
+h1{
+    font-size:60px;
+    color: white;
+}
+p{
+    color: white;
+    font-size: small;
+}
+.Section_Images{
+    margin-top: 100px !important;
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:0;
+    box-shadow: 0 0 20px rgb(128, 128, 128);
+}
+.logo_1{
+    width: 350px;
+    border-radius: 10px;
+}
+.logo_1:hover{
+    transform: translateY(-10px);
+    transition: 0.4s;
+    cursor: pointer;
+    box-shadow: 0 0 30px black;
+}
+.Contact{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    margin-top: 100px;
+}
+.Contact form{
+    border-radius: 10px;
+    background-color: rgb(9, 15, 37);
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.Submit{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 20px;
+}
+.Submit input{
+    height: 200px;
+    outline: none;
+    background-color: rgb(187, 185, 185);
+    box-shadow: 0 0 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 0 5px;
+}
+.button{
+    padding:10px 0;
+    font-size: 20px;
+    font-weight: 700;
+    background-color: brown;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.button:hover{
+    box-shadow: 0 0 30px brown;
+    transition: 0.4s;
+    cursor: pointer;
+}
+.Submit label{
+    font-weight:700;
+    color: rgb(255, 255, 255);
+}
+.Submit div{
+    display: flex;
+    flex-direction: column;
+}
+.inputs{
+    width: 40%;
+}
+.inputs div{
+    display: flex;
+    flex-direction: column;
+}
+.inputs div input{
+    background-color: rgb(187, 185, 185);
+    outline: none;
+    border: none;
+    height: 50px;
+    border-radius: 5px;
+    padding: 0 10px;
+    box-shadow: 0 0 10px;
+}
+.inputs div label{
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+}
